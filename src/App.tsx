@@ -21,17 +21,18 @@ function App() {
   return (
     <>
       <div>
-        {count}
+        состояние: {count}
         <br></br>
-        {countTwo}
+       состояние с умножением на два: {countTwo}
         <br></br>
-        {countTrhree}
+        
+        переменная: {countTrhree}
         <br></br>
-        {countRef.current}
+         реф: {countRef.current}
       </div>
-     <button onClick={()=>setCount(s=>s+1)}>sss</button>
+     <button className='' onClick={()=>setCount(s=>s+1)}>Запуск рендеринга и добавления к состояния</button>
      <br></br>
-     <button onClick={()=>fn()}>sss1</button>
+     <button onClick={()=>fn()}>Запуск функции которая добавляет к обычной переменой и добавляет к рефу</button>
     </>
   )
 }
